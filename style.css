@@ -1,0 +1,57 @@
+*:focus {
+    outline: 2px solid var(--kb-focus-main);
+    outline-offset: 2px;
+}
+
+*:focus:not(:focus-visible) {
+    outline: none;
+}
+
+.nav-menu.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(0, 0);
+}
+
+.nav-menu a {
+    color: var(--txt-main);
+    font-size: clamp(1rem, 5.5vw, 1.5rem);
+    text-decoration: none;
+    text-align: center;
+    font-weight: 500;
+    word-break: break-all;
+    text-shadow: 1px 1px 2px var(--txt-shadow),
+        1px -1px 2px var(--txt-shadow),
+        -1px 1px 2px var(--txt-shadow),
+        -1px -1px 2px var(--txt-shadow);
+}
+
+/* Accessibility and Interaction Enhancements */
+@media (hover: hover) and (pointer: fine) {
+    a:hover {
+        color: var(--txt-link-hl);
+    }
+
+    .nav-menu a:hover {
+        color: var(--txt-main);
+        opacity: 0.7;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nav-menu {
+        transform: none !important;
+    }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+    :root {
+        --bg-nav: #222 !important;
+    }
+
+    @media (prefers-color-scheme: light) {
+        :root {
+            --bg-nav: #fff !important;
+        }
+    }
+}

@@ -1,0 +1,28 @@
+.header-menu-btn {
+    visibility: hidden;
+}
+
+.header-menu-btn-noscript {
+    background: none;
+    border: 1px solid var(--enh-light);
+    color: var(--txt-main);
+    text-decoration: none;
+    font-size: 20px;
+    cursor: pointer;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: var(--bg-main);
+}
+
+.header-menu-btn-noscript:hover {
+    color: var(--txt-main);
+}
+
+.header-menu-btn-noscript::after {
+    content: "⋯";
+    font-weight: bold;
+}

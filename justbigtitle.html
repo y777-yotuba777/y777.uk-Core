@@ -10,7 +10,7 @@
         <link rel="apple-touch-icon" href="/path/to/your/icon.png">
         <link rel="stylesheet" href="critical.css">
         <link rel="stylesheet" href="style.css" media="print" onload="this.media='all'">
-        <noscript><link rel="stylesheet" href="style.css"></noscript>
+        <noscript><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="noscript.css"></noscript>
         <script defer src="script.js"></script>
         <!-- END HEAD MARKER -->
     </head>
@@ -25,6 +25,9 @@
                 </picture>
             </div>
             <button class="header-menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-haspopup="true"></button>
+            <noscript>
+                <a href="/navigation.html" class="header-menu-btn-noscript" aria-label="メニュー"></a>
+            </noscript>
         </header>
         <!-- END HEADER MARKER -->
         
@@ -62,16 +65,16 @@
                     <div class="footer-section">
                         <h3>Licenses</h3>
                         <div class="footer-license">
-                            &copy; yyyy [Insert your name here]. All rights reserved.<br>
+                            &copy; yyyy [Insert your name here]. Insert license here.<br>
                             <a href="/licenses.txt">Details</a>
                         </div>
                     </div>
                     
-                    <div class="version">v3.x.x β</div>
+                    <div class="version">v3.3.1</div>
                 </div>
                 
                 <div class="footer-right">
-                    <div class="site-id">example.example</div>
+                    <div class="site-id">Insert Site Domain Here</div>
                 </div>
             </div>
         </footer>

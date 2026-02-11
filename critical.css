@@ -10,7 +10,6 @@
     --txt-shadow: #000;
     --enh-light: #fff2;
     --kb-focus-main: #fb3;
-    --kb-focus-sub: #04c;
 }
 
 @media (prefers-color-scheme: light) {
@@ -26,7 +25,6 @@
         --txt-shadow: #fff;
         --enh-light: #fff2;
         --kb-focus-main: #d60;
-        --kb-focus-sub: #29f;
     }
 }
 
@@ -114,24 +112,8 @@ header {
 
 .nav-menu {
     position: fixed;
-    top: calc(40px + clamp(12px, 4vw, 20px));
-    right: clamp(12px, 4vw, 20px);
-    max-height: calc(100vh - 120px);
-    overflow-y: auto;
-    background-color: var(--bg-nav);
-    backdrop-filter: blur(3px);
-    -webkit-backdrop-filter: blur(3px);
-    border: 1px solid var(--enh-light);
-    padding: clamp(20px, 5vw, 28px);
-    border-radius: 30px;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    z-index: 99;
     opacity: 0;
     visibility: hidden;
-    transform: translate(clamp(12px, 4vw, 20px), calc(-1 * clamp(12px, 4vw, 20px)));
-    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
 }
 
 main {

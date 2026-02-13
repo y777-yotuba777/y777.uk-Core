@@ -140,7 +140,7 @@ main .name {
 }
 
 main p {
-    font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+    font-size: 1rem;
     text-align: left;
 }
 
@@ -175,8 +175,8 @@ footer {
     gap: 12px;
 }
 
-.footer-section h3 {
-    font-size: clamp(1rem, 3vw, 1.4rem);
+.footer-section p {
+    font-size: clamp(1.1rem, 3vw, 1.4rem);
     font-weight: normal;
     color: var(--txt-main);
     margin-bottom: 4px;
